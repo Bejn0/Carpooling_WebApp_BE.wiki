@@ -16,5 +16,7 @@ Here I have five sql statements, two SELECTs and one INSERT, DELETE, and UPDATE.
 
 ## Reservation
 
-Here I have three sql statements: 1. SELECT
+Here I have three sql statements, SELECT, INSERT and DELETE. SELECT returns all the reservations for the specified user. INSERT creates new reservation.
+DELETE deletes the reservation that has the provided ID.
 
+![ModelReservation](https://github.com/Bejn0/Carpooling_WebApp_BE/assets/90055500/e1fdd6c0-29ea-456f-83df-9bc8428609c7)
