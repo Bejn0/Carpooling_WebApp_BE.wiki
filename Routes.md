@@ -14,6 +14,11 @@ I have defined three endpoints for reservations routes, /reservations POST endpo
 
 ![ReservationRoutes](https://github.com/Bejn0/Carpooling_WebApp_BE/assets/90055500/ef540bd2-6b97-4431-936a-76cb458a9656)
 
+_Create-reservation_ function takes space and space left as inputs, space is referring to the amount of space the reservations is taking, space left is amount of available space left after that reservation has been made. That is why I need to update the ride and then create the reservation.
+
+_Delete-reservation_ function firstly updates the ride, adds back the space that the reservation has been taking, and then it deletes the reservation.
+
+![Reservation](https://github.com/Bejn0/Carpooling_WebApp_BE/assets/90055500/b294d392-fefa-4547-b757-7e577be27b27)
 
 ## Auth
 
